@@ -5,10 +5,10 @@ let b = point.y;
 const {x, z} = point;
 
 [a, b] = [b, a]; // swap values
-// console.log(a, b);
+console.log(a, b);
 
 
-// console.log(x, y);
+//console.log(x, y);
 
 // Complex destructuring example
 // const {
@@ -27,13 +27,13 @@ const user = {
 }
 
 const { address: { city, country }, ...others } = user;
-// console.log(city, country, others);
+console.log(city, country, others);
 
 // Rest operator in array destructuring
 const arr = [1, 2, 3, 4, 5];
 
 const [first, second, third, ...anything] = arr;
-// console.log(first, second, third, anything);
+console.log(first, second, third, anything);
 
 function sum(...numbers: number[]): number {
  let res = 0;
@@ -43,7 +43,7 @@ function sum(...numbers: number[]): number {
     return res;
 }
 
-// console.log(sum(1, 2, 3));
+console.log(sum(1, 2, 3));
 
 
 // type off
@@ -79,7 +79,7 @@ if(apiResponse.data.apiString in apiResponse.data) {
 
 const names = ['Alice', 'Bob', '_Charlie'];
 
-// console.log(new Number(5) instanceof Number);
+console.log(new Number(5) instanceof Number);
 
 let reponse: string | number = "20";
 
@@ -142,7 +142,7 @@ type User = {
     email?: string;
 }
 
-// console.log(({ id: 2, name: 'Aaryan'} as User).email!.toLowerCase());
+//console.log(({ id: 2, name: 'Aaryan'} as User).email!.toLowerCase());
 
 // Inheritance
 class Car {
